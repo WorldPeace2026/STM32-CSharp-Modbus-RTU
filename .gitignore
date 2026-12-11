@@ -1,0 +1,13 @@
+﻿bin/
+obj/
+.vs/
+Objects/
+Listings/
+*.uvguix.*
+*.uvoptx
+*.workspace
+*.bak
+*.o
+*.d
+*.crf
+*.axf
